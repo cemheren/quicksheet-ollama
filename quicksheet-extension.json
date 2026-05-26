@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-ollama",
+  "prefix": "ollama",
+  "description": "Local AI queries via Ollama — private, fast, no API key. Ask questions, summarize, translate, code-review from cells.",
+  "version": "1.0.0",
+  "author": "cemheren",
+  "protocol": "jsonl-stdio",
+  "runtime": "dotnet",
+  "homepage": "https://github.com/cemheren/quicksheet-ollama"
+}
